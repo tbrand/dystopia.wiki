@@ -6,7 +6,7 @@ If you want all features into it, build by below.
 cargo build --release --features all
 ```
 
-You can choice a feature by below. It reduce a binary size when you specify a feature.
+You can choice a feature by below. It reduces a binary size when you specify a feature.
 ```bash
 # The binary contains gateway feature
 cargo build --release --features gateway
