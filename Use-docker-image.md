@@ -23,3 +23,8 @@ You need to replace `<'IP:Port' of Cloud>` like `3.112.20.191:2777`.
 ```bash
 docker run -d -p 2777:2777 tbrand/dystopia cloud -a 0.0.0.0:2777
 ```
+
+### Using PostgreSQL
+```bash
+docker run -d -p 2777:2777 -e DATABASE_URL="postgres://[user]:[pass]@[host]:[port]/[database]" tbrand/dystopia cloud -a 0.0.0.0:2777
+```
