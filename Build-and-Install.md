@@ -20,4 +20,4 @@ cargo build --release --features cloud
 
 # Install
 
-TBD (Use the built binary, docker image or download from GitHub release)
+TBD (Use the built binary or docker image)
