@@ -1,6 +1,6 @@
-# Launch your Gateway
+# Launch your gateway
 
-You need to setup your own Gateway to protect from trackers since Gateway is the only component which decides the routes. You need docker and public cloud (We already have one) for this.
+You need to setup your own gateway to protect from trackers since gateway is the only component which decides the routes. You need docker and public cloud (We already have one) for this.
 
 Execute the command.
 ```bash
