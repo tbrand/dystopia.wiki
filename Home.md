@@ -14,6 +14,5 @@ The request through a public dystopia's cloud.
 
 Here are main features of Dystopia.
 - Easy to launch the node and join to the cloud powered by docker.
-- Flexible number of hops. (Tor is fixed as 3.)
 - Node equality. No roles (like gurad or entry) for every nodes.
-- Tor uses `socks5://` protocol but not for Dystopia.
+- Tor uses `socks5://` protocol but not for Dystopia. It uses `http://`
