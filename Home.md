@@ -9,3 +9,10 @@ curl https://google.com -x 54.95.171.65:2888 -L
 ```
 
 The request through a public dystopia's cloud.
+
+# Difference between Tor
+
+Here are main features of Dystopia.
+- Easy to launch the node and join to the cloud powered by docker.
+- Flexible number of hops. (Tor is fixed as 3.)
+- Node equality. No roles (like gurad or entry) for every nodes.
