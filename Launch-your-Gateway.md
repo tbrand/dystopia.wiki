@@ -7,7 +7,7 @@ Execute the command.
 docker run -d -p 2888:2888 --name dytp-gateway tbrand/dystopia gateway -a 0.0.0.0:2888 -c 3.112.20.191:2777
 ```
 
-`3.112.20.191:2777` is our public cloud. Cloud tell the nodes registered to your gateway.
+`3.112.20.191:2777` is our public cloud. Cloud tell the registered nodes to your gateway.
 
 You can see the logs by this command.
 
