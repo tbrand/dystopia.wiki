@@ -1,13 +1,13 @@
 # Launch your gateway
 
-You need to setup your own gateway to protect from trackers since gateway is the only component which decides the routes. You need docker and public cloud (We already have one) for this.
+You need to setup your own gateway to protect from trackers since gateway decides the routes. You need docker and public cloud (We already have one) for this.
 
 Execute the command.
 ```bash
 docker run -d -p 2888:2888 --name dytp-gateway tbrand/dystopia gateway -a 0.0.0.0:2888 -c 3.112.20.191:2777
 ```
 
-`3.112.20.191:2777` is our public cloud. Cloud tell the registered nodes to your gateway.
+`3.112.20.191:2777` is our public cloud. Cloud tells the registered nodes to your gateway.
 
 You can see the logs by this command.
 
