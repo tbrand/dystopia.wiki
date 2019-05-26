@@ -1,5 +1,12 @@
 # Joining to our public cloud
 
+**Public gateway is not managed for now.**
+**Please construct network on local PC.**
+
+**The documents are deprecated.**
+
+---
+
 If you have any idle computing resources on public cloud such as AWS or GCP, please join our public cloud!
 We already have a public cloud on
 
